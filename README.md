@@ -1,4 +1,3 @@
-[Uploading README.txt…]()
 Интернет-магазин
  Учебный проект: HTML + CSS + JavaScript, Node.js + Express, MySQL.
 
